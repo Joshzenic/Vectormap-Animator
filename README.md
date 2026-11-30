@@ -23,3 +23,6 @@ The frame counter shows which frame you're on currently and eraser mode just sho
 'vector mode' shows if you're using bitmap (which deletes all vector images and sprites on the canvas.) or not (disables your pen tool.)
 
 Thanks for using my little project :)
+
+Download:
+https://github.com/Joshzenic/Vectormap-Animator/releases/tag/1.0
