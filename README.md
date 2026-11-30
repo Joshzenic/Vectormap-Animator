@@ -9,15 +9,15 @@ p = play back all frames in memory sequentially
 enter = pick a vector image.
 
 ## -- Extra --
-c = erase the canvas
-d = delete the last frame in memory
-e = toggle eraser
-t = toggle UI
-e = import a vector image
-r = export your animation as a .anim file
-f = import a .anim file
-left arrow key = rotate vector left
-right arrow key = rotate vector right
+c = erase the canvas,
+d = delete the last frame in memory,
+e = toggle eraser,
+t = toggle UI,
+e = import a vector image,
+r = export your animation as a .anim file,
+f = import a .anim file,
+left arrow key = rotate vector left,
+right arrow key = rotate vector right,
 
 # How to use:
 'size' slider changes the pen size, 'fps' changes how many frames are played every second, 'res' changes how many pixels are drawn. 5 for highest quality rendering, 20 for lowest.
