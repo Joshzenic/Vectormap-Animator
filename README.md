@@ -24,5 +24,8 @@ The frame counter shows which frame you're on currently and eraser mode just sho
 
 Thanks for using my little project :)
 
-Download:
+Download zip:
 https://github.com/Joshzenic/Vectormap-Animator/releases/tag/1.0
+
+Download html:
+download Vectormap Animator.html
