@@ -28,4 +28,4 @@ Download zip:
 https://github.com/Joshzenic/Vectormap-Animator/releases/tag/1.0
 
 Download html:
-download Vectormap Animator.html
+https://github.com/Joshzenic/Vectormap-Animator/blob/main/Vectormap%20Animator.html
