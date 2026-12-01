@@ -10,14 +10,17 @@ enter = pick a vector image.
 
 ## -- Extra --
 c = erase the canvas,
-d = delete the last frame in memory,
+delete = delete the last frame in memory,
 e = toggle eraser,
 t = toggle UI,
 e = import a vector image,
+backspace = delete the current vector,
 r = export your animation as a .anim file,
 f = import a .anim file,
-left arrow key = rotate vector left,
-right arrow key = rotate vector right,
+left arrow key/a = rotate vector left,
+right arrow key/d = rotate vector right,
+up arrow key/w = increase vector size,
+down arrow key/s = decrease vector size,
 
 # How to use:
 'size' slider changes the pen size, 'fps' changes how many frames are played every second, 'res' changes how many pixels are drawn. 5 for highest quality rendering, 20 for lowest.
