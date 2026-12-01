@@ -1,10 +1,13 @@
-look in releases.
-specifically, Download files.
-there you'll find further instructions.
+the download links if you didnt see them:
 
+APK for Android:
+https://github.com/Joshzenic/Vectormap-Animator/releases/tag/1.0mobile
+
+EXE for Windows:
 https://github.com/Joshzenic/Vectormap-Animator/releases/tag/1.0
 
-or just look at the README :/
+to use the apk you just open it and wait for it to unpack.
+for the zip one, unzip the folder and then look for Vectormap Animator.exe
+yw
 
-
-btw heres the apk if you want it on android:
+bye bye :)
