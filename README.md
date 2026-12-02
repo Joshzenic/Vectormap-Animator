@@ -30,7 +30,7 @@ The frame counter shows which frame you're on currently and eraser mode just sho
 Thanks for using my little project :)
 
 Download zip:
-https://github.com/Joshzenic/Vectormap-Animator/releases/tag/1.0
+https://github.com/Joshzenic/Vectormap-Animator/releases/tag/desktop_release
 
 Download html:
 https://github.com/Joshzenic/Vectormap-Animator/blob/main/Vectormap%20Animator.html
