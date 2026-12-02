@@ -34,3 +34,6 @@ https://github.com/Joshzenic/Vectormap-Animator/releases/tag/desktop_release
 
 Download html:
 https://github.com/Joshzenic/Vectormap-Animator/blob/main/Vectormap%20Animator.html
+
+Download apk:
+https://github.com/Joshzenic/Vectormap-Animator/releases/tag/mobile_release
