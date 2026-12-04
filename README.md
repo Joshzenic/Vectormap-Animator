@@ -11,9 +11,9 @@ enter = pick a vector image.
 ## -- Extra --
 c = erase the canvas,
 delete = delete the last frame in memory,
-e = toggle eraser,
 t = toggle UI,
-e = import a vector image,
+e (in bitmap mode) = toggle eraser,
+e (in vector mode) = import a vector image,
 backspace = delete the current vector,
 r = export your animation as a .anim file,
 f = import a .anim file,
