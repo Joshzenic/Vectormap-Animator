@@ -24,7 +24,7 @@ up arrow key/w = increase vector size,
 down arrow key/s = decrease vector size,
 
 # How to use:
-'size' slider changes the pen size, 'fps' changes how many frames are played every second, 'res' changes how many pixels are drawn. 5 for highest quality rendering, 20 for lowest.
+'size' slider changes the pen size, 'fps' changes how many frames are played every second, 'res' changes how many pixels are drawn. 1 for highest quality rendering, 20 for lowest.
 The frame counter shows which frame you're on currently and eraser mode just shows if you have eraser toggled or not.
 'vector mode' shows if you're using bitmap (which deletes all vector images and sprites on the canvas.) or not (disables your pen tool.)
 
